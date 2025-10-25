@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+/*phần section1*/
+.ss1{
+    margin-left: 10px;
+    width: 30%;
+}
+.ss1 h2{
+    border-left: 5px solid sandybrown;
+    padding: 0px 0px 0px 15px;
+    
+}
+.ss1 img{
+    width: 100%;
+}
+/*phần section2*/
+.ss2{
+    width: 30%;
+}
+.ss2 h2{
+    border-left: 5px solid sandybrown;
+    padding: 0px 0px 0px 15px;
+    
+}
+.ss2 div img{
+    width: 100%;
+}
+.ss2 div{
+    position: relative;
+}
+.ss2 div p{
+    color: aliceblue;
+    font-size: 30px;
+    position: absolute;
+    left: 15px;
+    bottom: 25px;
+}
+/*phần aside*/
+aside{
+    width: 35%;
+    display: flex;
+}
+aside .div1{
+    background-color: rgb(242, 242, 242);
+    padding: 10px;
+    display: flex;
+    height: 30%;
+}
+aside .div1 img{
+    width: 35%;
+    height: 50%;
+}aside .div1 .div1-1{
+}
